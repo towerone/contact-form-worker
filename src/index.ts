@@ -17,7 +17,7 @@ export default {
       const message = formData.get("message") || "No message provided";
 
       await env.EMAIL.send({
-        to: "your-zoho-email@iterativestudio.com", // ← Change this to your real Zoho email
+        to: "carnell@iterativestudio.com", // ← Change this to your real Zoho email
         from: {
           email: "noreply@iterativestudio.com",
           name: "Studio Iterative Contact Form"
